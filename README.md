@@ -25,7 +25,7 @@ graphics, mathematics, and interactive gameplay to create a racing experience.
 
 ## Play the Game
 
-[Play The Monster](https://bookearth123-sudo.github.io/The-Monster-/)
+[Play The Monster](https://bookearth123-sudo.github.io/The-Monster/)
 
 ## Credits
 
